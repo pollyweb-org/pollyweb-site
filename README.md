@@ -9,6 +9,8 @@ This project is licensed under the Apache License 2.0. See [LICENSE](./LICENSE).
 ## Project Structure
 
 - `index.html`: Main website page.
+- `privacy.html`: Privacy policy page.
+- `terms.html`: Terms of Service page.
 - `newsletters/newsletter-01.html`: Newsletter landing/content page.
 - `images/`: Static image assets used by the pages.
 

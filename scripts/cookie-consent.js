@@ -186,7 +186,7 @@
         banner.setAttribute("aria-live", "polite");
         banner.setAttribute("aria-label", "Cookie consent");
         banner.innerHTML = [
-            '<p class="cookie-consent-text">We use privacy-friendly analytics cookies to understand site traffic. <a href="/terms.html">Learn more</a>.</p>',
+            '<p class="cookie-consent-text">We use privacy-friendly analytics cookies to understand site traffic. <a href="/privacy.html">Learn more</a>.</p>',
             '<div class="cookie-consent-actions">',
             '<button type="button" class="cookie-btn cookie-btn-secondary" data-consent="denied">No thanks</button>',
             '<button type="button" class="cookie-btn cookie-btn-primary" data-consent="granted">Accept</button>',
